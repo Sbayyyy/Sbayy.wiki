@@ -75,8 +75,7 @@ _log.LogWarning("Listing {ListingId} not found for seller {SellerId}", listingId
 
 No Console.WriteLine in production code.
 
-## 6. Git
-. Git, Branching & Commits
+## 6. Git, Branching & Commits
 
 - Branches: feature/<short-name>, fix/<short-name>.
 
