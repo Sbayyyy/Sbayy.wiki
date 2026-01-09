@@ -1,0 +1,6 @@
+Component Diagram![SbayComponent](https://github.com/user-attachments/assets/b3ac0883-8664-4581-86ad-00dfe10f51d7)
+Class Diagram![sbayclass](https://github.com/user-attachments/assets/bbd36e0f-1fc9-4862-85ac-277cdde418f5)
+Database Diagram![sbayDB](https://github.com/user-attachments/assets/85289d22-c097-452e-b222-6aa0fc203a04)
+Deployment Diagram![sbaydepl](https://github.com/user-attachments/assets/5697894c-931b-4401-8dd7-0c73640da3c7)
+Sequence Diagram![Sbayseq](https://github.com/user-attachments/assets/90335f6b-e19b-483e-8a7c-6616325d44e0)
+Strategy Diargram![sbayStrat](https://github.com/user-attachments/assets/9b7e66e3-8d9f-4af3-8ebb-bf8063b54314)
